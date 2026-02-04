@@ -1,0 +1,39 @@
+body{
+    height: 800px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    color: black;
+    padding: 25px;
+    font-weight: bold;
+}
+.Box1{
+    position: static;
+    background-color: steelblue;
+}
+
+.Box2{
+    position: relative;
+    top: 30px;
+    left: 40px;
+    background-color: tomato;
+    z-index: 2;
+}
+
+.Box3{
+    position: absolute;
+    bottom: 100px;
+    right: 100px;
+    background-color: purple;
+    z-index: 1;
+}
+
+.Box4{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: green;
+}
